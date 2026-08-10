@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaron Laurentius · Career Brief</title>
+<meta name="description" content="Aaron Laurentius — transformation leader in enterprise finance: ERP implementations, close platforms, SOX-regulated workflows, and applied AI. Phoenix, AZ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · macrostructure: Long Document (chaptered editorial) · tone: editorial · anchor hue: amber
+ * theme: studied-DNA (source: url https://aidailybrief.ai/) · paper #f1e5d0 · accent #e8902e
+ * display: Bricolage Grotesque 700-800 · body: Newsreader · label: JetBrains Mono
+ * nav: side chapter rail · footer: quiet contact index · studied: yes · DNA-source: url
+ * rev 2 — visible chapter titles, evidence panel in ch.02, link color, stronger dates
+ * Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 */
+
+:root{
+  --bg:#f1e5d0; --bg-top:#f9f1e2; --card:#fffdf7; --panel:#1d1610; --cream:#f5ecd7;
+  --ink:#1c150d; --line:#d9c8a6; --line-card:#dccdb0; --line-dark:#4a3a28;
+  --muted:#6f5f46; --muted-dim:#9b8a6f; --on-dark:#cabd9f; --on-dark-dim:#8b7d64;
+  --amber:#e8902e; --link:#8a4e0c; --green:#54b441; --red:#df5236; --teal:#1f9e8e;
+
+  --font-display:"Bricolage Grotesque",sans-serif;
+  --font-body:"Newsreader",Georgia,serif;
+  --font-mono:"JetBrains Mono",monospace;
+
+  --space-2xs:4px; --space-xs:8px; --space-sm:16px; --space-md:24px;
+  --space-lg:40px; --space-xl:64px; --space-2xl:96px; --space-3xl:clamp(64px,9vw,120px);
+
+  --text-body:clamp(16.5px,1.35vw,18px);
+  --text-lede:clamp(18px,2vw,21px);
+  --text-item:clamp(19px,2.2vw,24px);
+  --text-co:clamp(26px,3.6vw,36px);
+  --text-ch:clamp(30px,4.5vw,44px);
+  --text-mast:clamp(44px,8.2vw,92px);
+  --text-stat:clamp(26px,3.5vw,38px);
+
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  font-size:var(--text-body);
+  line-height:1.55;
+  color:var(--ink);
+  background:var(--bg);
+  background-image:radial-gradient(130% 80% at 50% -8%,var(--bg-top),var(--bg));
+  background-repeat:no-repeat;
+  -webkit-font-smoothing:antialiased;
+}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+
+/* ---------- primitives ---------- */
+h1,h2,h3,h4{font-family:var(--font-display);font-style:normal;margin:0;overflow-wrap:anywhere;min-width:0}
+p{margin:0 0 1em}
+strong{font-weight:600}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--ink)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--card);padding:10px 16px;font-family:var(--font-mono);font-size:12px;z-index:50}
+.skip:focus{left:12px;top:12px}
+
+.kicker{
+  font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);margin:0 0 var(--space-sm);
+}
+.kicker .n{color:var(--amber)}
+
+/* ---------- layout ---------- */
+.layout{
+  max-width:1120px;margin:0 auto;
+  padding:0 clamp(20px,4.5vw,48px) var(--space-xl);
+  display:grid;grid-template-columns:172px minmax(0,1fr);gap:clamp(32px,4vw,64px);
+}
+main{min-width:0;max-width:760px}
+section{scroll-margin-top:24px}
+.chapter{
+  margin-top:var(--space-3xl);
+  border-top:1px solid var(--line);
+  padding-top:clamp(40px,6vw,64px);
+}
+.chapter.masthead{margin-top:0;border-top:none;padding-top:var(--space-3xl)}
+.chtitle{
+  font-size:var(--text-ch);font-weight:800;letter-spacing:-.015em;line-height:1.05;
+  margin:0 0 clamp(28px,4vw,44px);
+}
+.chtitle .num{color:var(--amber);margin-right:12px}
+
+/* ---------- chapter rail (desktop) ---------- */
+.rail{display:block}
+.rail-inner{position:sticky;top:48px;padding-top:var(--space-3xl)}
+.rail ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.rail a{
+  display:block;padding:7px 0 7px 16px;text-decoration:none;
+  font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.14em;
+  color:var(--muted);position:relative;transition:color .15s var(--ease);
+}
+.rail a .n{margin-right:8px;color:var(--muted-dim)}
+.rail a:hover{color:var(--ink)}
+.rail a.active{color:var(--ink);font-weight:700}
+.rail a.active .n{color:var(--amber)}
+.rail a.active::before{
+  content:"";position:absolute;left:-1px;top:6px;bottom:6px;width:2px;background:var(--amber);
+}
+.rail .aux{margin-top:var(--space-sm);padding-left:16px}
+.rail .aux a{padding-left:0}
+
+/* ---------- phone chapter bar (<700px only) ---------- */
+.mobilebar,.mobilenav{display:none}
+@media (max-width:879px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .rail{display:none}
+}
+@media (min-width:880px) and (max-width:1023px){
+  .layout{grid-template-columns:132px minmax(0,1fr);gap:32px}
+}
+@media (max-width:699px){
+  .mobilebar{
+    display:flex;position:sticky;top:0;z-index:10;align-items:center;justify-content:space-between;
+    gap:12px;margin:0 calc(-1*clamp(20px,4.5vw,48px));padding:9px clamp(20px,4.5vw,48px);
+    background:var(--bg-top);border-bottom:1px solid var(--line);
+  }
+  .mobilebar .where{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+  .mobilebar .where .n{color:var(--amber)}
+  .mobilebar button{
+    font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;
+    background:none;border:none;color:var(--link);padding:4px 0;cursor:pointer;
+    text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:3px;
+  }
+  .mobilenav{
+    position:sticky;top:37px;z-index:10;margin:0 calc(-1*clamp(20px,4.5vw,48px));
+    padding:8px clamp(20px,4.5vw,48px) 14px;background:var(--bg-top);border-bottom:1px solid var(--line);
+  }
+  .mobilenav.open{display:block}
+  .mobilenav a{
+    display:block;padding:8px 0;text-decoration:none;
+    font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.14em;color:var(--muted);
+    border-bottom:1px solid var(--line);
+  }
+  .mobilenav a:last-child{border-bottom:none}
+  .mobilenav a .n{color:var(--amber);margin-right:10px}
+  section{scroll-margin-top:56px}
+}
+
+/* ---------- masthead ---------- */
+.masthead h1{
+  font-size:var(--text-mast);font-weight:800;line-height:.96;letter-spacing:-.02em;
+  margin:0 0 var(--space-md);
+}
+.contact{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;color:var(--muted);
+  display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:var(--space-lg);
+}
+.masthead .rule{border:none;border-top:2px solid var(--ink);margin:0 0 var(--space-lg)}
+.lede{font-size:var(--text-lede);line-height:1.6;max-width:62ch}
+
+/* ---------- impact clusters (hero) ---------- */
+.clusters{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,2.5vw,32px);
+  margin-top:var(--space-lg);border-top:1px solid var(--line);padding-top:var(--space-md);
+}
+.clusters.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cluster{border-left:1px solid var(--line);padding-left:var(--space-sm);display:flex;flex-direction:column;gap:4px}
+.cluster:first-child{border-left:none;padding-left:0}
+.cl{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.cv{font-family:var(--font-display);font-weight:800;font-size:var(--text-stat);line-height:1.05;letter-spacing:-.01em}
+.cs{font-size:14.5px;line-height:1.45;color:var(--muted)}
+@media (max-width:699px){
+  .clusters,.clusters.four{grid-template-columns:minmax(0,1fr)}
+  .cluster{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+  .cluster:first-child{border-top:none;padding-top:0;margin-top:0}
+}
+
+/* ---------- roles ---------- */
+.role{margin-top:var(--space-md)}
+.role h3{font-size:var(--text-co);font-weight:800;letter-spacing:-.015em;line-height:1.08}
+.role h3 .tick{font-family:var(--font-mono);font-size:.42em;font-weight:500;color:var(--muted);letter-spacing:.06em}
+.rolemeta{
+  font-family:var(--font-mono);font-size:12.5px;letter-spacing:.06em;
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 var(--space-md);
+}
+.rolemeta .t{font-weight:700;color:var(--ink)}
+.rolemeta .d{font-weight:500;color:var(--ink)}
+.rolemeta .loc{color:var(--muted)}
+.live{
+  font-family:var(--font-mono);font-size:10px;font-weight:700;letter-spacing:.18em;
+  color:var(--amber);display:inline-flex;align-items:center;gap:6px;
+}
+.live .dot{width:6px;height:6px;border-radius:50%;background:var(--amber);animation:pulse 2.6s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ---------- initiative rows (executive scan layer) ---------- */
+.inits{margin:0 0 var(--space-md)}
+.init{
+  display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px clamp(14px,2.5vw,24px);
+  padding:12px 0;border-top:1px solid var(--line);align-items:baseline;
+}
+.init:first-child{border-top:none}
+.il{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.6}
+.init p{margin:0;font-size:16px;line-height:1.5;max-width:62ch}
+@media (max-width:699px){.init{grid-template-columns:minmax(0,1fr)}}
+
+.callout{
+  font-size:var(--text-item);font-family:var(--font-body);font-weight:500;line-height:1.4;
+  border-left:2px solid var(--amber);padding-left:var(--space-sm);margin:var(--space-md) 0;max-width:56ch;
+}
+
+/* ---------- flagship feature (the one dark block — ARCS) ---------- */
+.feature{
+  background:var(--panel);color:var(--on-dark);
+  padding:clamp(28px,4.5vw,48px) clamp(22px,3.5vw,44px);
+  margin:var(--space-md) 0 var(--space-lg);
+}
+.feature .fk{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+.feature h4{font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--cream);line-height:1.15;margin:0 0 var(--space-sm);max-width:26ch}
+.feature .fd{font-size:15.5px;line-height:1.55;color:var(--on-dark);max-width:58ch;margin:var(--space-sm) 0 0}
+.fstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(14px,2.5vw,28px);border-top:1px solid var(--line-dark);padding-top:var(--space-sm);margin-top:var(--space-sm)}
+.fstat{border-left:1px solid var(--line-dark);padding-left:var(--space-sm)}
+.fstat:first-child{border-left:none;padding-left:0}
+.fv{font-family:var(--font-display);font-weight:800;font-size:var(--text-stat);line-height:1.05;color:var(--cream);display:block}
+.fl{font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-dim);display:block;margin-top:5px;line-height:1.5}
+@media (max-width:699px){
+  .fstats{grid-template-columns:minmax(0,1fr)}
+  .fstat{border-left:none;padding-left:0;border-top:1px solid var(--line-dark);padding-top:10px;margin-top:10px}
+  .fstat:first-child{border-top:none;padding-top:0;margin-top:0}
+}
+
+/* ---------- disclosure ---------- */
+details.more{margin:var(--space-sm) 0 0}
+details.more summary{
+  list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--link);
+  padding:4px 0;
+}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:hover{color:var(--ink)}
+details.more summary .arr{color:var(--amber);transition:transform .15s var(--ease)}
+details.more summary:hover .arr{transform:translateX(3px)}
+details.more .s-close{display:none}
+details.more[open] .s-open{display:none}
+details.more[open] .s-close{display:inline}
+details.more[open] summary .arr{transform:rotate(-90deg)}
+details.more[open] summary:hover .arr{transform:rotate(-90deg) translateX(3px)}
+.full{list-style:none;margin:var(--space-sm) 0 0;padding:var(--space-sm) 0 0;border-top:1px solid var(--line);max-width:68ch}
+.full li{padding:9px 0 9px 20px;position:relative;font-size:16px}
+.full li::before{content:"·";position:absolute;left:4px;color:var(--amber);font-weight:700}
+
+/* ---------- selected work ---------- */
+.workhead{margin-top:var(--space-2xl)}
+.work{background:var(--card);border:1px solid var(--line-card);padding:18px 20px 16px;margin-top:12px}
+.work:first-of-type{margin-top:0}
+.work .wk{font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin:0 0 8px}
+.work h3{font-size:var(--text-item);font-weight:800;margin:0 0 6px}
+.work p{max-width:64ch;margin-bottom:12px;font-size:15.5px;line-height:1.5}
+.worklink{
+  font-family:var(--font-mono);font-size:11.5px;font-weight:700;letter-spacing:.14em;
+  color:var(--link);display:inline-flex;align-items:center;gap:8px;
+  text-decoration:underline;text-decoration-color:var(--amber);
+  text-decoration-thickness:1.5px;text-underline-offset:4px;
+}
+.worklink .arr{color:var(--amber);transition:transform .15s var(--ease)}
+.worklink:hover{color:var(--ink)}
+.worklink:hover .arr{transform:translate(2px,-2px)}
+
+/* ---------- consulting case index ---------- */
+.case{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1.25fr);
+  gap:6px clamp(16px,2.5vw,32px);padding:var(--space-md) 0;border-top:1px solid var(--line);
+  align-items:start;
+}
+.case h4{font-size:var(--text-item);font-weight:800;margin:0 0 4px}
+.case .ck{font-family:var(--font-mono);font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
+.case .cv2{font-family:var(--font-display);font-weight:800;font-size:clamp(20px,2.6vw,26px);line-height:1.05;display:block}
+.case.big .cv2{font-size:var(--text-stat)}
+.case .cs2{font-family:var(--font-mono);font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-top:5px;line-height:1.5}
+.case .c3{font-family:var(--font-mono);font-size:11.5px;line-height:1.7;letter-spacing:.02em;color:var(--muted);padding-top:4px}
+@media (max-width:699px){
+  .case{grid-template-columns:minmax(0,1fr);gap:8px}
+  .case .c3{padding-top:0}
+}
+
+.arch{border-top:1px solid var(--line);padding:var(--space-sm) 0 10px}
+.arch:first-of-type{border-top:none;padding-top:0}
+.arch .archrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.arch h3{font-size:clamp(18px,2vw,21px);font-weight:800}
+.arch .dates{font-family:var(--font-mono);font-size:11.5px;font-weight:500;letter-spacing:.08em;color:var(--ink)}
+.arch .roleline{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:2px 0 6px}
+.arch p{max-width:64ch;margin-bottom:4px;font-size:15.5px;line-height:1.5}
+
+/* ---------- systems ---------- */
+.sysgroup{margin-top:var(--space-lg)}
+.sysgroup:first-of-type{margin-top:0}
+.sysgroup .wk{font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin:0 0 var(--space-sm);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{
+  font-family:var(--font-mono);font-size:11.5px;font-weight:500;letter-spacing:.04em;
+  border:1px solid var(--line);padding:7px 12px;
+}
+
+/* ---------- education / footer ---------- */
+.edu h3{font-size:var(--text-item);font-weight:800;margin-bottom:4px}
+.edu .roleline{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:2px 0 8px}
+.edu p{max-width:64ch}
+.eduitem{border-top:1px solid var(--line);padding:var(--space-md) 0 var(--space-sm)}
+.eduitem:first-of-type{border-top:none;padding-top:0}
+
+footer{border-top:2px solid var(--ink);margin-top:var(--space-2xl);padding-top:var(--space-md)}
+footer .contact{margin-bottom:var(--space-sm)}
+footer .fin{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;color:var(--muted-dim)}
+
+/* ---------- entrance ---------- */
+.rise{opacity:0;transform:translateY(10px);transition:opacity .18s var(--ease),transform .18s var(--ease)}
+.rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rise{opacity:1;transform:none;transition:none}
+  .live .dot{animation:none}
+  .rail a,.worklink .arr,details.more summary .arr{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="mobilebar">
+  <span class="where" id="mb-where"><span class="n">01</span> / 07 · OVERVIEW</span>
+  <button id="mb-btn" aria-expanded="false" aria-controls="mb-nav">CHAPTERS</button>
+</div>
+<nav class="mobilenav" id="mb-nav" aria-label="Chapters">
+  <a href="#overview"><span class="n">01</span>OVERVIEW</a>
+  <a href="#now"><span class="n">02</span>NOW</a>
+  <a href="#transformation"><span class="n">03</span>TRANSFORMATION</a>
+  <a href="#consulting"><span class="n">04</span>CONSULTING</a>
+  <a href="#earlier"><span class="n">05</span>EARLIER</a>
+  <a href="#systems"><span class="n">06</span>SYSTEMS</a>
+  <a href="#education"><span class="n">07</span>EDUCATION</a>
+</nav>
+
+<div class="layout">
+
+  <aside class="rail">
+    <div class="rail-inner">
+      <nav aria-label="Chapters">
+        <ol>
+          <li><a href="#overview" data-ch="overview"><span class="n">01</span>OVERVIEW</a></li>
+          <li><a href="#now" data-ch="now"><span class="n">02</span>NOW</a></li>
+          <li><a href="#transformation" data-ch="transformation"><span class="n">03</span>TRANSFORMATION</a></li>
+          <li><a href="#consulting" data-ch="consulting"><span class="n">04</span>CONSULTING</a></li>
+          <li><a href="#earlier" data-ch="earlier"><span class="n">05</span>EARLIER</a></li>
+          <li><a href="#systems" data-ch="systems"><span class="n">06</span>SYSTEMS</a></li>
+          <li><a href="#education" data-ch="education"><span class="n">07</span>EDUCATION</a></li>
+        </ol>
+        <div class="aux"><a href="#work">SELECTED WORK</a></div>
+      </nav>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- 01 · OVERVIEW -->
+    <section class="chapter masthead" id="overview" aria-labelledby="h-overview">
+      <p class="kicker"><span class="n">01</span> / OVERVIEW</p>
+      <h1 id="h-overview">AARON<br>LAURENTIUS</h1>
+      <div class="contact">
+        <span>Phoenix, AZ</span>
+        <a href="tel:+17346342395">(734) 634-2395</a>
+        <a href="mailto:aaron.laurentius@gmail.com">aaron.laurentius@gmail.com</a>
+        <a href="https://www.linkedin.com/in/aaron-laurentius-48b9bb138/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <hr class="rule">
+      <p class="lede rise">Transformation leader with <strong>10+ years</strong> redesigning how enterprise
+      finance actually works — across ERP implementations, close platforms, and SOX-regulated
+      workflows. Daily hands-on builder with the agentic AI stack (Claude, Claude Code, Cowork,
+      ChatGPT), with a record of driving adoption past launch: an AI program reaching
+      <strong>100+ employees</strong> in Finance and Accounting, and a reconciliation platform
+      migration built with AI through requirements, testing, and deployment — live in
+      <strong>12 weeks</strong> for <strong>~$1M</strong> in three-year value.</p>
+
+      <div class="clusters rise">
+        <div class="cluster">
+          <span class="cl">AI Program</span>
+          <span class="cv">100+</span>
+          <span class="cs">employees — 12 use cases, winning case in active pilot</span>
+        </div>
+        <div class="cluster">
+          <span class="cl">ARCS Migration</span>
+          <span class="cv">~12 weeks</span>
+          <span class="cs">2-person team · ~$1M 3-year value</span>
+        </div>
+        <div class="cluster">
+          <span class="cl">Oracle Fusion</span>
+          <span class="cv">$15M</span>
+          <span class="cs">two-phase program · on-time / on-budget</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · NOW -->
+    <section class="chapter" id="now" aria-labelledby="h-now">
+      <h2 class="chtitle" id="h-now"><span class="num">02</span>Now</h2>
+      <article class="role rise">
+        <h3>Verra Mobility <span class="tick">NASDAQ: VRRM</span></h3>
+        <div class="rolemeta">
+          <span class="t">Financial Systems Manager</span>
+          <span class="d">8/2025 – Present</span>
+          <span class="loc">Mesa, AZ</span>
+          <span class="live"><span class="dot"></span>LIVE</span>
+        </div>
+
+        <div class="feature rise">
+          <p class="fk">Flagship · BlackLine → Oracle ARCS</p>
+          <h4>AI-enabled, full-lifecycle reconciliation platform migration</h4>
+          <div class="fstats">
+            <div class="fstat"><span class="fv">~12 weeks</span><span class="fl">to go-live</span></div>
+            <div class="fstat"><span class="fv">2-person</span><span class="fl">team</span></div>
+            <div class="fstat"><span class="fv">~$1M</span><span class="fl">3-year value</span></div>
+          </div>
+          <p class="fd">Redesigned the reconciliation workflow end to end — owning evaluation,
+          requirements, development, testing, deployment, control design, and support.</p>
+        </div>
+
+        <div class="inits">
+          <div class="init">
+            <span class="il">AI Program</span>
+            <p>Built from the ground up — a two-day workshop for <strong>100+ employees</strong>,
+            a hackathon producing <strong>12 use cases</strong>, winning case in active pilot.</p>
+          </div>
+          <div class="init">
+            <span class="il">Fusion Phase 2</span>
+            <p>PMO across all major workstreams — an on-time, on-budget go-live completing the
+            <strong>$15M two-phase program</strong>; SOD assessments across RTR, STS, and QTC.</p>
+          </div>
+          <div class="init">
+            <span class="il">Systems + Applied AI</span>
+            <p>Administrator for <strong>Oracle Fusion ERP, FCCS, BlackLine, and PBCS</strong> ·
+            ~15 operational SOX controls · enterprise AI council · custom Claude Cowork skills
+            saving <strong>~30 minutes daily</strong>.</p>
+          </div>
+        </div>
+        <details class="more">
+          <summary><span class="s-open">VIEW FULL ROLE</span><span class="s-close">HIDE FULL ROLE</span><span class="arr">→</span></summary>
+          <ul class="full">
+            <li>Built Finance &amp; Accounting's AI program from the ground up — organized a two-day
+                workshop for 100+ employees and a follow-on hackathon producing 12 use cases, with
+                the winning case now in active pilot.</li>
+            <li>Led the AI-enabled, full-lifecycle migration from BlackLine to Oracle ARCS —
+                redesigning the reconciliation workflow end to end and owning evaluation,
+                requirements, development, testing, deployment, control design, and support —
+                reaching go-live in ~12 weeks with a 2-person team and capturing ~$1M in 3-year
+                value.</li>
+            <li>Served on the PMO for Oracle Fusion ERP Phase 2, supporting all major workstreams
+                to an on-time, on-budget go-live that completed the $15M two-phase program.</li>
+            <li>Led segregation-of-duties impact assessments across Fusion mega-processes (RTR,
+                STS, QTC) — remediating through OTBI reporting, role redesign, and access cleanup
+                to ensure ITGCs passed for the implementation.</li>
+            <li>System administrator for Oracle Fusion ERP, FCCS, BlackLine, and PBCS — owning
+                first-line Finance application support, ~15 operational SOX controls, quarterly
+                release reviews, and reporting modernization and master data governance in
+                partnership with Product and finance leadership.</li>
+            <li>Appointed to the enterprise AI council — supporting product evaluation of
+                Alexandria, an earnings-prep tool, through council review and into pilot.</li>
+            <li>Build custom Claude Cowork skills automating daily finance workflows — including
+                an open-items status process (report pull, Excel pivot, drafted owner follow-ups,
+                Teams confirmation) saving ~30 minutes daily, and a workbook analyzer that flags
+                formulas and hardcodes in complex models, deployed on a large impairment
+                analysis.</li>
+          </ul>
+        </details>
+      </article>
+
+      <!-- SELECTED WORK — supporting module, not a numbered chapter -->
+      <div class="workhead" id="work">
+        <p class="kicker">SELECTED WORK</p>
+        <article class="work rise">
+          <p class="wk">AI / Product</p>
+          <h3>Footnote</h3>
+          <p>AI filing analysis, built solo with Claude Code — SEC filings become interactive
+          analyses where every figure links to its exact source passage; a patrol feed watches
+          new filings daily.</p>
+          <a class="worklink" href="https://footnote-3fy.pages.dev" target="_blank" rel="noopener">VIEW LIVE APP <span class="arr">↗</span></a>
+        </article>
+        <article class="work rise">
+          <p class="wk">AI / Product film</p>
+          <h3>Footnote — the origin prototype</h3>
+          <p>The hand-built interactive analysis of a single 10-K that became the product above,
+          filmed as a walkthrough.</p>
+          <a class="worklink" href="https://youtu.be/bpyBnWEdUlI" target="_blank" rel="noopener">WATCH FILM <span class="arr">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 · TRANSFORMATION -->
+    <section class="chapter" id="transformation" aria-labelledby="h-transformation">
+      <h2 class="chtitle" id="h-transformation"><span class="num">03</span>Transformation</h2>
+      <article class="role rise">
+        <h3>Verra Mobility</h3>
+        <div class="rolemeta">
+          <span class="t">Accounting Transformation Manager</span>
+          <span class="d">6/2023 – 8/2025</span>
+          <span class="loc">Mesa, AZ</span>
+        </div>
+        <p class="callout">Led the BlackLine Journal Entry Module implementation to successful
+        go-live — remediating a <strong>material weakness disclosed on the 10-K</strong>.</p>
+
+        <div class="clusters four rise">
+          <div class="cluster">
+            <span class="cl">Funding secured</span>
+            <span class="cv">~$15M</span>
+            <span class="cs">two-phase ERP rollout</span>
+          </div>
+          <div class="cluster">
+            <span class="cl">Requirements</span>
+            <span class="cv">~750</span>
+            <span class="cs">across RTR, STS, QTC</span>
+          </div>
+          <div class="cluster">
+            <span class="cl">Systems integrated</span>
+            <span class="cv">20+</span>
+            <span class="cs">Great Plains → Fusion</span>
+          </div>
+          <div class="cluster">
+            <span class="cl">SOX controls</span>
+            <span class="cv">18 / 0</span>
+            <span class="cs">executed / audit findings</span>
+          </div>
+        </div>
+
+        <div class="inits" style="margin-top:var(--space-md)">
+          <div class="init">
+            <span class="il">ERP Selection</span>
+            <p>One of three core team members on the CFO/CTO initiative to replace the ERP,
+            ahead of Oracle Fusion's selection.</p>
+          </div>
+          <div class="init">
+            <span class="il">Operations</span>
+            <p>Administered BlackLine for <strong>~70 users</strong> · resolved
+            <strong>~25%</strong> of Fusion Phase 1 hypercare incidents as Reporting Lead.</p>
+          </div>
+        </div>
+        <details class="more">
+          <summary><span class="s-open">VIEW FULL ROLE</span><span class="s-close">HIDE FULL ROLE</span><span class="arr">→</span></summary>
+          <ul class="full">
+            <li>One of three core team members on a CFO/CTO strategic initiative to replace the
+                ERP — evaluating Oracle Fusion Cloud Financials, SAP, Microsoft Dynamics 365, and
+                NetSuite ahead of Fusion's selection.</li>
+            <li>Secured ~$15M in funding for the two-phase Great Plains–to–Oracle Fusion rollout
+                integrating 20+ enterprise systems; ran the discovery that captured ~750
+                requirements across RTR, STS, and QTC for partner bidding and design.</li>
+            <li>Led the BlackLine Journal Entry Module implementation to successful go-live,
+                remediating a material weakness disclosed on the 10-K.</li>
+            <li>Selected as Fusion Phase 1 Reporting Lead — defining management, operational, SOX,
+                and ad hoc reporting frameworks in OTBI — and resolved ~25% of hypercare incidents
+                in ServiceNow.</li>
+            <li>Administered BlackLine for ~70 users and redesigned its integration architecture
+                to ingest GL balances from Fusion, Great Plains, and SAP ByDesign — ensuring
+                reconciliation continuity post-ERP.</li>
+            <li>Executed 18 SOX controls and led IT audit walkthroughs (ITACs/ITGCs) with zero
+                findings; SDLC audit testing passed internal and external audit.</li>
+            <li>Contributed to quarterly Audit Committee materials and led resource planning
+                aligning BU leaders and GPOs to deliver Fusion Phase 1 on time and on budget.</li>
+          </ul>
+        </details>
+      </article>
+    </section>
+
+    <!-- 04 · CONSULTING -->
+    <section class="chapter" id="consulting" aria-labelledby="h-consulting">
+      <h2 class="chtitle" id="h-consulting"><span class="num">04</span>Consulting</h2>
+      <article class="role rise">
+        <h3>Accenture</h3>
+        <div class="rolemeta">
+          <span class="d">4/2021 – 6/2023</span>
+          <span class="loc">Phoenix, AZ</span>
+        </div>
+
+        <div class="case rise">
+          <div class="c1">
+            <h4>Leading Pharma Company</h4>
+            <p class="ck">Associate Consulting Manager · 12/2022 – 6/2023</p>
+          </div>
+          <div class="c2">
+            <span class="cv2">$3M</span>
+            <span class="cs2">contract from R2R capacity assessment</span>
+          </div>
+          <div class="c3">SAP S/4HANA finance implementation · team of 3–5 · 5-person program addition</div>
+        </div>
+
+        <div class="case big rise">
+          <div class="c1">
+            <h4>EV Automotive Company</h4>
+            <p class="ck">Business Consultant</p>
+          </div>
+          <div class="c2">
+            <span class="cv2">$52M</span>
+            <span class="cs2">AP invoice backlog cleared</span>
+          </div>
+          <div class="c3">Procure-to-Pay redesign · SOX compliance · 10 flows · 5 SOPs · 3 RACIs</div>
+        </div>
+
+        <div class="case rise">
+          <div class="c1">
+            <h4>Global Cosmetic Supplier</h4>
+            <p class="ck">Team Lead · Fortune 500</p>
+          </div>
+          <div class="c2">
+            <span class="cv2">130</span>
+            <span class="cs2">reconciliations per close</span>
+          </div>
+          <div class="c3">20 pay runs · 40 journal entries per close · 20+ SOPs · NA → Asia outsourcing</div>
+        </div>
+
+        <div class="case rise">
+          <div class="c1">
+            <h4>Agile Services Flex Hiring</h4>
+            <p class="ck">Team Lead</p>
+          </div>
+          <div class="c2">
+            <span class="cv2">90+</span>
+            <span class="cs2">analysts onboarded</span>
+          </div>
+          <div class="c3">30+ interviews · monthly trainings for sessions of 15–100 attendees</div>
+        </div>
+
+        <details class="more">
+          <summary><span class="s-open">VIEW FULL ENGAGEMENTS</span><span class="s-close">HIDE FULL ENGAGEMENTS</span><span class="arr">→</span></summary>
+          <ul class="full">
+            <li>Performed operational Record-to-Report capacity assessment for senior client
+                leadership, resulting in a $3M contract and first footprint into the client's
+                finance arena.</li>
+            <li>Managed a team of 3–5 driving critical paths of an SAP S/4HANA finance
+                implementation (from Oracle EBS) in tandem with the system integrator; identified
+                capacity constraints that drove a 5-person program addition.</li>
+            <li>Redesigned the Procure-to-Pay workflow through root cause analysis and procurement
+                policy redesign — clearing a $52M AP invoice backlog and driving SOX compliance of
+                core P2P functions.</li>
+            <li>Developed 10 process flows, 5 SOPs, and 3 RACIs surrounding vendor onboarding
+                through stakeholder discovery sessions; liaised between business leaders and IT
+                partners to refine requirements and roadmap.</li>
+            <li>Managed a 3-person payroll team executing month-end/quarter-end close (130
+                reconciliations, 20 pay runs, 40 journal entries per close); devised 20+ SOPs
+                enabling global process outsourcing from North America to Asia.</li>
+            <li>Conducted 30+ interviews supporting onboarding of 90+ analysts; developed and led
+                monthly finance and accounting trainings for sessions of 15–100 attendees.</li>
+          </ul>
+        </details>
+      </article>
+    </section>
+
+    <!-- 05 · EARLIER -->
+    <section class="chapter" id="earlier" aria-labelledby="h-earlier">
+      <h2 class="chtitle" id="h-earlier"><span class="num">05</span>Earlier</h2>
+
+      <div class="arch rise">
+        <div class="archrow"><h3>Valor Plastics &amp; Tanks LLC</h3><span class="dates">11/2020 – 4/2021 · Burnet, TX</span></div>
+        <p class="roleline">ERP Implementation Consultant (Contract)</p>
+        <p>Managed the Epicor-to-Acumatica ERP transition, including data migration; supported
+        leadership in securing a <strong>$400K equipment loan</strong> through forecasting,
+        increasing manufacturing capacity by <strong>30%</strong>.</p>
+      </div>
+
+      <div class="arch rise">
+        <div class="archrow"><h3>Plante Moran, PLLC</h3><span class="dates">8/2017 – 5/2020 · Southfield, MI</span></div>
+        <p class="roleline">Assurance Senior (6/2019 – 5/2020) · Assurance Staff (8/2017 – 6/2019)</p>
+        <p>Led audit teams of 2–4 serving <strong>15–20 clients annually</strong> through financial
+        statement audits, reviews, and compilations, delivering findings and control
+        recommendations to senior management. Performed detail testing, variance analysis, and
+        internal control testing across client systems including NetSuite, QuickBooks, Microsoft
+        Dynamics, SAP, and Workday.</p>
+      </div>
+
+      <div class="arch rise">
+        <div class="archrow"><h3>Oxford Companies</h3><span class="dates">8/2016 – 8/2017 · Ann Arbor, MI</span></div>
+        <p class="roleline">Project Coordinator</p>
+        <p>Created and presented the Procore PM software business case to company leadership,
+        resulting in implementation that streamlined communication and saved
+        <strong>$100K annually</strong>.</p>
+      </div>
+
+      <div class="arch rise">
+        <div class="archrow"><h3>Michigan State Police</h3><span class="dates">4/2015 – 8/2016 · Mt. Pleasant, MI</span></div>
+        <p class="roleline">Forensic Accounting Assistant</p>
+        <p>Completed and presented a net worth analysis to the lead detective of a homicide
+        investigation that contributed to a <strong>life-sentence conviction</strong>.</p>
+      </div>
+    </section>
+
+    <!-- 06 · SYSTEMS -->
+    <section class="chapter" id="systems" aria-labelledby="h-systems">
+      <h2 class="chtitle" id="h-systems"><span class="num">06</span>Systems</h2>
+
+      <div class="sysgroup rise">
+        <span class="wk">Enterprise Systems</span>
+        <ul class="chips">
+          <li>Oracle Fusion Cloud ERP</li><li>Oracle ARCS</li><li>Oracle FCCS</li>
+          <li>Oracle PBCS</li><li>BlackLine</li><li>NetSuite</li>
+          <li>SAP S/4HANA &amp; ByDesign</li><li>OTBI</li><li>Boomi</li>
+          <li>ServiceNow</li><li>Workday</li><li>Acumatica</li><li>Microsoft Great Plains</li>
+        </ul>
+      </div>
+      <div class="sysgroup rise">
+        <span class="wk">AI Tools</span>
+        <ul class="chips">
+          <li>Claude</li><li>Claude Code</li><li>Claude Cowork</li><li>ChatGPT</li><li>Microsoft Copilot</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 07 · EDUCATION -->
+    <section class="chapter" id="education" aria-labelledby="h-education">
+      <h2 class="chtitle" id="h-education"><span class="num">07</span>Education &amp; Activities</h2>
+
+      <div class="edu">
+        <div class="eduitem rise">
+          <h3>Central Michigan University</h3>
+          <p class="roleline">Mt. Pleasant, MI</p>
+          <p>Bachelor of Science, Business Administration – Accounting<br>
+          Cum Laude · President's List · Dean's List</p>
+        </div>
+        <div class="eduitem rise">
+          <h3>Benedictine University Football</h3>
+          <p class="roleline">Student-Athlete</p>
+        </div>
+        <div class="eduitem rise">
+          <h3>Sigma Alpha Epsilon Fraternity, Michigan Delta Omega Chapter</h3>
+          <p class="roleline">Eminent Treasurer</p>
+        </div>
+      </div>
+
+      <footer>
+        <div class="contact">
+          <span>Phoenix, AZ</span>
+          <a href="tel:+17346342395">(734) 634-2395</a>
+          <a href="mailto:aaron.laurentius@gmail.com">aaron.laurentius@gmail.com</a>
+          <a href="https://www.linkedin.com/in/aaron-laurentius-48b9bb138/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <p class="fin">AARON LAURENTIUS · CAREER BRIEF</p>
+      </footer>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Entrance rise — progressive enhancement */
+  var risers = document.querySelectorAll(".rise");
+  if (reduced || !("IntersectionObserver" in window)) {
+    Array.prototype.forEach.call(risers, function(el){ el.classList.add("in"); });
+  } else {
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); ro.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    Array.prototype.forEach.call(risers, function(el){ ro.observe(el); });
+  }
+
+  /* Active chapter — rail + phone indicator */
+  var names = { overview:"OVERVIEW", now:"NOW", transformation:"TRANSFORMATION",
+                consulting:"CONSULTING", earlier:"EARLIER", systems:"SYSTEMS", education:"EDUCATION" };
+  var order = ["overview","now","transformation","consulting","earlier","systems","education"];
+  var where = document.getElementById("mb-where");
+  function setActive(id){
+    var idx = order.indexOf(id); if (idx < 0) return;
+    Array.prototype.forEach.call(document.querySelectorAll(".rail a[data-ch]"), function(a){
+      a.classList.toggle("active", a.getAttribute("data-ch") === id);
+    });
+    if (where) where.innerHTML = '<span class="n">0' + (idx+1) + '</span> / 07 · ' + names[id];
+  }
+  if ("IntersectionObserver" in window) {
+    var co = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) setActive(e.target.id); });
+    }, { rootMargin: "-20% 0px -65% 0px" });
+    order.forEach(function(id){
+      var el = document.getElementById(id); if (el) co.observe(el);
+    });
+  }
+  setActive("overview");
+
+  /* Phone chapter list */
+  var btn = document.getElementById("mb-btn"), nav = document.getElementById("mb-nav");
+  if (btn && nav) {
+    btn.addEventListener("click", function(){
+      var open = nav.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    Array.prototype.forEach.call(nav.querySelectorAll("a"), function(a){
+      a.addEventListener("click", function(){
+        nav.classList.remove("open");
+        btn.setAttribute("aria-expanded","false");
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
